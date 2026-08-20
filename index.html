@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>AURA Acoustics - หน้าแรก</title>
+  <link rel="stylesheet" href="gridstyle.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="site-header">
+      <img src="images/header.jpg" alt="AURA Acoustics Logo">
+    </header>
+
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+    </nav>
+
+    <main class="site-main">
+
+      <section class="content">
+
+        <div class="content-section">
+          <h2>ยินดีต้อนรับสู่ร้านของเรา</h2>
+          <p>เรามีสินค้าหลากหลายและราคาพิเศษสำหรับคุณ</p>
+          <img src="images/shop.jpg" alt="หน้าร้าน AURA Acoustics">
+        </div>
+
+        <div class="content-section">
+          <h2>ร้านอยู่จังหวัดปราจีนบุรี</h2>
+          <p>การเดินทางสะดวกเข้าได้สองทาง</p>
+          <img src="images/map.png" alt="แผนที่ร้าน AURA Acoustics จังหวัดปราจีนบุรี">
+        </div>
+
+      </section>
+
+      <aside class="signup">
+        <h2>สมัครสมาชิก</h2>
+        <form class="signup-form" action="#" method="post">
+
+          <div class="field">
+            <label for="firstname">ชื่อ</label>
+            <input type="text" id="firstname" name="firstname" placeholder="ชื่อจริง">
+          </div>
+
+          <div class="field">
+            <label for="lastname">นามสกุล</label>
+            <input type="text" id="lastname" name="lastname" placeholder="นามสกุล">
+          </div>
+
+          <div class="field">
+            <label for="email">อีเมล</label>
+            <input type="email" id="email" name="email" placeholder="example@domain.com">
+          </div>
+
+          <div class="field">
+            <label for="password">รหัสผ่าน</label>
+            <input type="password" id="password" name="password" placeholder="อย่างน้อย 8 ตัวอักษร">
+          </div>
+
+          <div class="field">
+            <label for="confirm-password">ยืนยันรหัสผ่าน</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="ยืนยันรหัสผ่าน">
+          </div>
+
+          <div class="field">
+            <label for="phone">เบอร์โทรศัพท์</label>
+            <input type="tel" id="phone" name="phone" placeholder="083-xxx-xxxx">
+          </div>
+
+          <div class="field">
+            <label>เพศ</label>
+            <div class="gender-group">
+              <span><input type="radio" id="male" name="gender" value="male"><label for="male">ชาย</label></span>
+              <span><input type="radio" id="female" name="gender" value="female"><label for="female">หญิง</label></span>
+              <span><input type="radio" id="unspecified" name="gender" value="unspecified"><label for="unspecified">ไม่ระบุ</label></span>
+            </div>
+          </div>
+
+          <div class="pref-group">
+            <span><input type="checkbox" id="news" name="news"><label for="news">รับข่าวสาร</label></span>
+            <span><input type="checkbox" id="promo" name="promo"><label for="promo">โปรโมชั่น</label></span>
+            <span><input type="checkbox" id="event" name="event"><label for="event">กิจกรรม</label></span>
+          </div>
+
+          <div class="field">
+            <label for="member-type">ประเภทสมาชิก</label>
+            <select id="member-type" name="member-type">
+              <option value="normal">Normal</option>
+              <option value="premium">Premium</option>
+              <option value="vip">VIP</option>
+            </select>
+          </div>
+
+          <div class="terms">
+            <input type="checkbox" id="terms" name="terms">
+            <label for="terms">ยอมรับข้อกำหนดและเงื่อนไข</label>
+          </div>
+
+          <button type="submit" class="signup-btn">สมัครสมาชิก</button>
+
+          <p class="privacy-note">เราจะเก็บข้อมูลของคุณเป็นความลับ</p>
+        </form>
+      </aside>
+
+    </main>
+
+    <footer class="site-footer">
+      <img src="images/footer.jpg" alt="AURA Acoustics Footer">
+    </footer>
+
+  </div>
+</body>
+</html>
